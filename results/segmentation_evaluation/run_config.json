@@ -1,0 +1,16 @@
+{
+  "model": "bact_phase_omni",
+  "gpu": false,
+  "channels": [
+    0,
+    0
+  ],
+  "diameter": null,
+  "omni": true,
+  "min_area": 150,
+  "iou_threshold": 0.5,
+  "seed": 42,
+  "omnipose_version": "1.1.4",
+  "torch_version": "2.14.1",
+  "numpy_version": "2.2.6"
+}
