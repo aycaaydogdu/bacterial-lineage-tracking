@@ -1,0 +1,4 @@
+Radius_pixels,Candidate_pairs,Reference_links,Covered_links,Candidate_link_recall,Reference_divisions,Covered_divisions,Candidate_division_event_recall
+20.0,58008,30142,30065,0.9974454249883883,317,247,0.7791798107255521
+30.0,120689,30142,30139,0.9999004711034437,317,315,0.9936908517350158
+40.0,224111,30142,30142,1.0,317,317,1.0

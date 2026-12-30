@@ -1,0 +1,19 @@
+{
+  "max_distance": 20.0,
+  "feature_columns": [
+    "dx_normalized",
+    "dy_normalized",
+    "distance_normalized",
+    "iou",
+    "source_overlap_fraction",
+    "target_overlap_fraction",
+    "log_area_ratio"
+  ],
+  "positive_events": [
+    "continuation",
+    "division"
+  ],
+  "negative_sampling": "none",
+  "scipy_version": "1.15.3",
+  "scikit_image_version": "0.25.2"
+}

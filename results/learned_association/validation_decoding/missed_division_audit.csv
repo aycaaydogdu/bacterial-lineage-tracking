@@ -1,0 +1,37 @@
+source_frame,parent_id,daughter_a,daughter_b,reason
+327,2821,2822,3007,At least one daughter outside candidate gate
+532,3926,3927,3932,At least one daughter outside candidate gate
+552,3792,3793,3796,At least one daughter outside candidate gate
+572,3817,3818,3825,At least one daughter outside candidate gate
+613,460,461,474,"Both candidates available, not recovered"
+613,2278,2279,2280,At least one daughter outside candidate gate
+634,2347,2348,2349,At least one daughter outside candidate gate
+634,4438,4439,4442,At least one daughter outside candidate gate
+634,5033,5034,5037,At least one daughter outside candidate gate
+654,1216,1217,1220,At least one daughter outside candidate gate
+654,5056,5057,5058,"Both candidates available, not recovered"
+675,1654,1655,1658,At least one daughter outside candidate gate
+675,3854,3855,3856,At least one daughter outside candidate gate
+675,4113,4114,4115,At least one daughter outside candidate gate
+675,4336,4337,4338,At least one daughter outside candidate gate
+695,2535,2536,2537,"Both candidates available, not recovered"
+695,4205,4206,4209,"Both candidates available, not recovered"
+695,5615,5616,5617,At least one daughter outside candidate gate
+716,1484,1485,1486,At least one daughter outside candidate gate
+716,4427,4428,4429,At least one daughter outside candidate gate
+716,6078,6079,6082,At least one daughter outside candidate gate
+736,45,46,47,At least one daughter outside candidate gate
+736,1788,1789,1790,At least one daughter outside candidate gate
+736,2953,2954,2957,At least one daughter outside candidate gate
+736,3048,3049,3052,"Both candidates available, not recovered"
+736,4356,4357,4358,"Both candidates available, not recovered"
+757,3672,3673,3674,At least one daughter outside candidate gate
+757,4603,4604,4605,At least one daughter outside candidate gate
+757,6050,6051,6052,At least one daughter outside candidate gate
+757,6057,6058,6059,At least one daughter outside candidate gate
+777,5659,5660,5661,At least one daughter outside candidate gate
+798,1831,1832,1833,At least one daughter outside candidate gate
+798,2514,2515,2516,At least one daughter outside candidate gate
+798,3057,3058,3059,At least one daughter outside candidate gate
+798,3169,3170,3171,At least one daughter outside candidate gate
+798,3284,3285,3286,At least one daughter outside candidate gate

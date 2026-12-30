@@ -1,0 +1,20 @@
+{
+  "max_distance": 30.0,
+  "feature_columns": [
+    "dx_normalized",
+    "dy_normalized",
+    "distance_normalized",
+    "iou",
+    "source_overlap_fraction",
+    "target_overlap_fraction",
+    "log_area_ratio"
+  ],
+  "positive_events": [
+    "continuation",
+    "division"
+  ],
+  "negative_sampling": "none",
+  "scipy_version": "1.15.3",
+  "scikit_image_version": "0.25.2",
+  "selection_basis": "Training-only coverage\u2013complexity analysis: 315/317 complete divisions covered at 30 pixels."
+}

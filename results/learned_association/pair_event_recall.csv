@@ -1,0 +1,5 @@
+Split,Event,Reference_links,Candidate_links,Excluded_by_gate,Accepted_true_links,Rejected_by_MLP,Recall_within_candidates,Recall_over_all_reference_links
+train,continuation,29508,29501,7,29459,42,0.9985763194467984,0.9983394333740002
+train,division,634,564,70,558,6,0.9893617021276596,0.8801261829652997
+validation,continuation,14673,14667,6,14628,39,0.9973409695234199,0.9969331425066449
+validation,division,292,262,30,255,7,0.9732824427480916,0.8732876712328768
