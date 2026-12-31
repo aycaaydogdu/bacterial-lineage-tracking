@@ -1,0 +1,7 @@
+condition,source_frame,reference_parent,All_endpoints_matched,Parent_initially_protected,Combined_area_ratio,Individual_area_rule_pass,Combined_area_rule_pass
+GT masks,595,3932,True,False,1.07091469681,True,True
+Predicted masks,595,3932,True,False,1.06358974359,True,True
+GT masks,597,3395,True,False,1.09773539928,True,True
+Predicted masks,597,3395,True,False,1.10340775558,True,True
+GT masks,599,5330,True,False,1.0739476678,True,True
+Predicted masks,599,5330,True,False,1.07718501703,True,True

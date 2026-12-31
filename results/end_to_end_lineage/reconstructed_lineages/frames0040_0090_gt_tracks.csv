@@ -1,0 +1,6 @@
+sequence,condition,window,track_id,start_frame,end_frame,observed_frames,parent_id,ends_with_division,left_boundary,right_boundary,unlinked_start_inside_window,unlinked_end_inside_window
+01,GT masks,frames0040_0090,1,40,90,51,0,False,True,True,False,False
+01,GT masks,frames0040_0090,2,40,90,51,0,False,True,True,False,False
+01,GT masks,frames0040_0090,3,40,43,4,0,True,True,False,False,False
+01,GT masks,frames0040_0090,4,44,90,47,3,False,False,True,False,False
+01,GT masks,frames0040_0090,5,44,90,47,3,False,False,True,False,False

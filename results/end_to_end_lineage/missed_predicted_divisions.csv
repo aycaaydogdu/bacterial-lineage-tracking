@@ -1,0 +1,4 @@
+window,source_frame,target_frame,parent_id,daughter_a,daughter_b,recovered_with_GT_masks
+frames0590_0610,595,596,3932,3933,3936,False
+frames0590_0610,597,598,3395,3396,3409,False
+frames0590_0610,599,600,5330,5331,5342,False

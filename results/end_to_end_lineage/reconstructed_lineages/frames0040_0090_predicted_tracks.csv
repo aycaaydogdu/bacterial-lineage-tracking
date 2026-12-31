@@ -1,0 +1,18 @@
+sequence,condition,window,track_id,start_frame,end_frame,observed_frames,parent_id,ends_with_division,left_boundary,right_boundary,unlinked_start_inside_window,unlinked_end_inside_window
+01,Predicted masks,frames0040_0090,1,40,43,4,0,True,True,False,False,False
+01,Predicted masks,frames0040_0090,2,40,90,51,0,False,True,True,False,False
+01,Predicted masks,frames0040_0090,3,40,90,51,0,False,True,True,False,False
+01,Predicted masks,frames0040_0090,4,41,41,1,0,False,False,False,True,True
+01,Predicted masks,frames0040_0090,5,44,90,47,1,False,False,True,False,False
+01,Predicted masks,frames0040_0090,6,44,90,47,1,False,False,True,False,False
+01,Predicted masks,frames0040_0090,7,45,45,1,0,False,False,False,True,True
+01,Predicted masks,frames0040_0090,8,47,47,1,0,False,False,False,True,True
+01,Predicted masks,frames0040_0090,9,52,52,1,0,False,False,False,True,True
+01,Predicted masks,frames0040_0090,10,54,54,1,0,False,False,False,True,True
+01,Predicted masks,frames0040_0090,11,61,62,2,0,False,False,False,True,True
+01,Predicted masks,frames0040_0090,12,66,66,1,0,False,False,False,True,True
+01,Predicted masks,frames0040_0090,13,71,72,2,0,False,False,False,True,True
+01,Predicted masks,frames0040_0090,14,79,79,1,0,False,False,False,True,True
+01,Predicted masks,frames0040_0090,15,81,81,1,0,False,False,False,True,True
+01,Predicted masks,frames0040_0090,16,84,84,1,0,False,False,False,True,True
+01,Predicted masks,frames0040_0090,17,87,87,1,0,False,False,False,True,True

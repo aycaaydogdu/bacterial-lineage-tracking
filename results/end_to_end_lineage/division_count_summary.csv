@@ -1,0 +1,7 @@
+window,condition,Reference_divisions,Predicted_divisions,Final_count_error,Relative_count_error
+frames0040_0090,GT masks,1,1,0,0.0
+frames0040_0090,Predicted masks,1,1,0,0.0
+frames0390_0410,GT masks,26,25,-1,-0.0384615384615
+frames0390_0410,Predicted masks,26,26,0,0.0
+frames0590_0610,GT masks,122,119,-3,-0.0245901639344
+frames0590_0610,Predicted masks,122,119,-3,-0.0245901639344

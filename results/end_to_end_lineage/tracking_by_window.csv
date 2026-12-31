@@ -1,0 +1,7 @@
+sequence,window,condition,Link_TP,Link_FP,Link_FN,Division_TP,Division_FP,Division_FN,Reference_links,Reference_divisions,Predicted_divisions,Transitions,Division_count_MAE,Link_Precision,Link_Recall,Link_F1,Division_Precision,Division_Recall,Division_F1
+01,frames0040_0090,GT masks,197,0,0,1,0,0,197,1,1,50,0.0,1.0,1.0,1.0,1.0,1.0,1.0
+01,frames0040_0090,Predicted masks,197,2,0,1,0,0,197,1,1,50,0.0,0.989949748744,1.0,0.994949494949,1.0,1.0,1.0
+01,frames0390_0410,GT masks,1611,0,1,25,0,1,1612,26,25,20,0.05,1.0,0.999379652605,0.999689730065,1.0,0.961538461538,0.980392156863
+01,frames0390_0410,Predicted masks,1612,0,0,26,0,0,1612,26,26,20,0.0,1.0,1.0,1.0,1.0,1.0,1.0
+01,frames0590_0610,GT masks,11281,0,5,119,0,3,11286,122,119,20,0.15,1.0,0.999556973241,0.999778437542,1.0,0.975409836066,0.98755186722
+01,frames0590_0610,Predicted masks,11278,10,8,119,0,3,11286,122,119,20,0.15,0.999114103473,0.999291157186,0.999202622486,1.0,0.975409836066,0.98755186722

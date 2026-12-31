@@ -1,0 +1,3 @@
+sequence,condition,Link_TP,Link_FP,Link_FN,Division_TP,Division_FP,Division_FN,Reference_links,Reference_divisions,Predicted_divisions,Transitions,Division_count_MAE,Link_Precision,Link_Recall,Link_F1,Division_Precision,Division_Recall,Division_F1
+01,GT masks,13089,0,6,145,0,4,13095,149,145,90,0.0444444444444,1.0,0.999541809851,0.999770852429,1.0,0.973154362416,0.986394557823
+01,Predicted masks,13087,12,8,146,0,3,13095,149,146,90,0.0333333333333,0.999083899534,0.999389079801,0.999236466366,1.0,0.979865771812,0.989830508475

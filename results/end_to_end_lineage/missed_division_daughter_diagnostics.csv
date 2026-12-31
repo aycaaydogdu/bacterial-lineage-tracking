@@ -1,0 +1,13 @@
+condition,source_frame,reference_parent,reference_daughter,Endpoints_matched,Distance_pixels,Within_radius,MLP_probability,Passes_probability_gate
+GT masks,595,3932,3933,True,12.5363719275,True,0.99888330698,True
+GT masks,595,3932,3936,True,24.9457605903,True,0.116936825216,False
+Predicted masks,595,3932,3933,True,12.6193237136,True,0.998910903931,True
+Predicted masks,595,3932,3936,True,24.8701718464,True,0.121539078653,False
+GT masks,597,3395,3396,True,11.9615927191,True,0.91902667284,True
+GT masks,597,3395,3409,True,22.6217014753,True,0.271898269653,False
+Predicted masks,597,3395,3396,True,11.9894247339,True,0.924118816853,True
+Predicted masks,597,3395,3409,True,22.3991910413,True,0.343604445457,False
+GT masks,599,5330,5331,True,9.9124632722,True,0.953526437283,True
+GT masks,599,5330,5342,True,21.9988777881,True,0.435764461756,False
+Predicted masks,599,5330,5331,True,9.96992545696,True,0.953867912292,True
+Predicted masks,599,5330,5342,True,21.8822053045,True,0.443698406219,False

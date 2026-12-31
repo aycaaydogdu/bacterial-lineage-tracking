@@ -1,0 +1,7 @@
+condition,window,Tracks,Entirely_unmatched_tracks,Identity_mixed_tracks,Unmatched_observations,Reference_IDs,Fragmented_reference_IDs,Never_matched_reference_IDs,Extra_fragments
+GT masks,frames0040_0090,5,0,0,0,5,0,0,0
+Predicted masks,frames0040_0090,17,12,0,14,5,0,0,0
+GT masks,frames0390_0410,119,0,1,0,120,0,0,0
+Predicted masks,frames0390_0410,120,0,0,0,120,0,0,0
+GT masks,frames0590_0610,752,0,3,0,753,2,0,2
+Predicted masks,frames0590_0610,755,2,3,12,753,3,0,3
