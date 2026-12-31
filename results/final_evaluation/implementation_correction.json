@@ -1,0 +1,6 @@
+{
+  "description": "Return empty links when candidate generation produces no feasible pairs.",
+  "previous_module_sha256": "fc1ae3a3119c5576cc151191a222277b0b3d37868ad44e0ebdf0efd146d53068",
+  "corrected_module_sha256": "64dd7835d623a1f6eb495d378757c7035bf56e241300dae49586af9cb1876d9c",
+  "model_or_threshold_changes": false
+}

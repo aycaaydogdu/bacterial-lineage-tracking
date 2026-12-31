@@ -179,7 +179,7 @@ def assign_one_to_one(
         source_mask, target_mask, max_distance=max_distance
     )
 
-    if n == 0 or m == 0:
+    if n == 0 or m == 0 or candidates.empty:
         return pd.DataFrame(columns=columns), candidates
 
     if cost_mode == "geometric":

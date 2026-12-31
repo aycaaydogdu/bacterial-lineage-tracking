@@ -1,0 +1,19 @@
+{
+  "sequence": "04",
+  "frame": 63,
+  "raw_sha256": "abccacda9600c654c53c2bfb0ac861f03bb6f18ee8c9cb59715787343c723c9f",
+  "inference_settings": {
+    "model": "bact_phase_omni",
+    "omnipose_version": "1.1.4",
+    "torch_version": "2.14.1",
+    "channels": [
+      0,
+      0
+    ],
+    "diameter": null,
+    "omni": true,
+    "device": "cpu"
+  },
+  "inference_seconds": 8.09943858301267,
+  "minimum_area": 150
+}

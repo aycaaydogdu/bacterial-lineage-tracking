@@ -1,0 +1,18 @@
+window,source_frame,target_frame,condition,Link_FP,Link_FN,Division_TP,Division_FP,Division_FN,Reference_divisions,Predicted_divisions,Division_count_error
+frames0040_0090,67,68,Predicted masks,1,0,0,0,0,0,0,0
+frames0040_0090,86,87,Predicted masks,1,0,0,0,0,0,0,0
+frames0590_0610,590,591,GT masks,1,2,3,1,1,4,4,0
+frames0590_0610,590,591,Predicted masks,1,2,3,1,1,4,4,0
+frames0590_0610,596,597,Predicted masks,1,1,4,0,1,5,4,-1
+frames0590_0610,597,598,Predicted masks,2,1,4,1,0,4,5,1
+frames0590_0610,598,599,Predicted masks,1,0,8,0,0,8,8,0
+frames0590_0610,600,601,GT masks,0,1,3,0,1,4,3,-1
+frames0590_0610,600,601,Predicted masks,0,1,3,0,1,4,3,-1
+frames0590_0610,602,603,Predicted masks,1,0,2,0,0,2,2,0
+frames0590_0610,603,604,Predicted masks,1,0,0,0,0,0,0,0
+frames0590_0610,604,605,Predicted masks,1,1,2,0,1,3,2,-1
+frames0590_0610,605,606,Predicted masks,2,1,4,1,0,4,5,1
+frames0590_0610,607,608,GT masks,0,1,3,0,1,4,3,-1
+frames0590_0610,607,608,Predicted masks,0,1,3,0,1,4,3,-1
+frames0590_0610,608,609,Predicted masks,1,0,6,0,0,6,6,0
+frames0590_0610,609,610,Predicted masks,1,0,2,0,0,2,2,0
